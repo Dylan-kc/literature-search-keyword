@@ -1,6 +1,6 @@
 ---
 name: literature-search-keyword
-description: Generate literature search keywords for academic research. Use this skill when you need to create search queries for CNKI (知网) or Web of Science, particularly for generating keyword combinations for academic literature review. The user wants to search academic journals in specific fields (economics, management, accounting/finance) at specific tiers (A, B, C level). They need help with: (1) generating comprehensive keyword lists around a research topic, (2) combining keywords in proper search syntax (SU for subject, KY for keywords, TKA for topic/abstract), (3) selecting appropriate journals from their institution's approved list. This skill is for academic researchers, PhD students, and faculty doing literature reviews.
+description: "Generate literature-search keywords and ready-to-use database queries for academic reviews. Use when Codex needs to expand a research topic into Chinese or English keywords, build CNKI or Web of Science search syntax, or filter economics, management, accounting, and finance journals by tier."
 ---
 
 # Literature Search Keyword Generator

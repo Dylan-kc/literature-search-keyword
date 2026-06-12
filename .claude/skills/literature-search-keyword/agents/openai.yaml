@@ -1,0 +1,7 @@
+interface:
+  display_name: "Literature Search Keywords"
+  short_description: "Build CNKI and Web of Science search queries"
+  default_prompt: "Use $literature-search-keyword to build CNKI and Web of Science search queries for my research topic."
+
+policy:
+  allow_implicit_invocation: true
